@@ -7,7 +7,7 @@ A multi-agent evaluation framework that assesses AI-generated responses across r
 
 🚀 Live Demo
 Experience the deployed AI Eval Sentinel application:
-
+Project demo video link: https://drive.google.com/file/d/1eVNXfnm_8ZsWNku04IEy4eXgNI0xoffV/view?usp=sharing
 Launch AI Eval Sentinel
 
 The application is deployed using Vercel (Frontend) and Render (Backend).
